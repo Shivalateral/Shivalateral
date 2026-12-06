@@ -120,14 +120,46 @@ If you're into data, analytics, AI, or simply enjoy solving problems in unconven
 
 ## GitHub activity
 
+
+<h2 align="center">📊 The Build Log — GitHub Activity</h2>
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shivalateral&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=E5F3FF&icon_color=22D3EE" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivalateral&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=E5F3FF" height="165" alt="Most used languages" />
+  <i>Less talking. More building. Every commit tells a story.</i>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Shivalateral&hide_border=true&background=0B1220&ring=22D3EE&fire=22D3EE&currStreakLabel=E5F3FF&sideLabels=E5F3FF&dates=94A3B8" alt="GitHub contribution streak" />
+  <a href="https://github.com/Shivalateral?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore-My%20Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://github.com/Shivalateral?tab=overview">
+    <img src="https://img.shields.io/badge/View-Contributions-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
+
+<h3 align="center">🔥 Contribution Streak</h3>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Shivalateral&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=8A2BE2&currStreakLabel=00D4FF"
+    alt="GitHub Contribution Streak"
+    width="75%"
+  />
+</p>
+
+<h3 align="center">⚡ My Developer Mindset</h3>
+
+<p align="center">
+  🐍 Python &nbsp; • &nbsp;
+  🗄️ SQL &nbsp; • &nbsp;
+  📊 Power BI &nbsp; • &nbsp;
+  📗 Excel &nbsp; • &nbsp;
+  🤖 Applied AI
+</p>
+
+<p align="center">
+  <b>Curiosity → Experiments → Insights → Impact</b>
+</p>
+
 
 ## Certifications
 
