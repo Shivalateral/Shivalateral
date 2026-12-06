@@ -69,75 +69,48 @@ If you're into data, analytics, AI, or simply enjoy solving problems in unconven
 
 ## Featured projects
 
+<h2 align="center">🚀 Featured Projects</h2>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 E-Commerce Sales Insights & Root Cause Analysis</h3>
-      <p>
-        An end-to-end e-commerce analytics project combining Python,
-        Microsoft Excel, and Power BI to investigate sales performance,
-        shipping delays, cancellations, and profitability drivers.
-        Includes statistical analysis and Root Cause Analysis (RCA)
-        to identify operational issues and business insights.
-      </p>
-      <p><strong>🔄 Data Workflow:</strong></p>
-      <ol>
-        <li><strong>Python:</strong> Data cleaning, preprocessing, validation, and statistical analysis using Pandas and NumPy.</li>
-        <li><strong>Python → Excel:</strong> Exporting processed datasets and analytical results into Excel files.</li>
-        <li><strong>Excel:</strong> Data validation, KPI calculations, PivotTables, and supporting analysis.</li>
-        <li><strong>Excel → Power BI:</strong> Importing structured Excel datasets for data modelling, DAX measures, and interactive dashboards.</li>
-        <li><strong>Web Deployment:</strong> Publishing the project website through Netlify for online access to the project and its insights.</li>
-      </ol>
-      <p><strong>🛠️ Tech Stack:</strong> Python · Pandas · NumPy · Excel · Power BI · DAX · Statistics · Netlify</p>
-      <p>
-        <a href="https://insightsr.netlify.app/" target="_blank">🚀 Explore Live Project</a>
-      </p>
+      <h3>🛒 E-Commerce Sales Insights & RCA</h3>
+      <p>End-to-end e-commerce analytics investigating sales performance, shipping delays, cancellations, and profitability through statistical analysis and Root Cause Analysis.</p>
+      <p><strong>Workflow:</strong> Python → Excel → Power BI → Netlify</p>
+      <p><strong>Stack:</strong> Python · Pandas · NumPy · Excel · Power BI · DAX · Statistics</p>
+      <p><a href="https://insightsr.netlify.app/">🚀 Live Project</a></p>
     </td>
-
     <td width="50%" valign="top">
       <h3>🤖 DataPilot AI</h3>
-      <p>
-        An AI-assisted job discovery and matching platform, designed to
-        help organize job search workflows and evaluate opportunities
-        against a candidate profile.
-      </p>
+      <p>An AI-assisted job discovery and matching platform designed to evaluate job opportunities against a candidate profile.</p>
       <p><strong>Stack:</strong> Python · FastAPI · AI/ML</p>
-      <p>
-        <a href="https://github.com/Shivalateral/datapilot-ai">Source Code</a> ·
-        <a href="https://datapilot-ai-2.onrender.com/">Live Demo</a>
-      </p>
+      <p><a href="https://github.com/Shivalateral/datapilot-ai">Source Code</a> · <a href="https://datapilot-ai-2.onrender.com/">Live Demo</a></p>
     </td>
   </tr>
-
   <tr>
     <td width="50%" valign="top">
       <h3>✈️ Airline Loyalty Customer Insights</h3>
-      <p>
-        Exploring airline customer loyalty, booking behaviour, travel
-        patterns, and customer insights to uncover meaningful business
-        trends through data analytics.
-      </p>
+      <p>Analyzing airline customer loyalty, booking behaviour, travel patterns, and customer insights to discover business trends.</p>
       <p><strong>Stack:</strong> Python · SQL · Power BI</p>
-      <p>
-        <a href="https://airline-loyalty-customer-insights.onrender.com/" target="_blank">
-          🚀 Explore Live Demo
-        </a>
-      </p>
+      <p><a href="https://airline-loyalty-customer-insights.onrender.com/">🚀 Live Demo</a></p>
     </td>
-
     <td width="50%" valign="top">
       <h3>🌌 SHIVA DIGITAL REALM</h3>
-      <p>
-        A 3D interactive portfolio blending creativity, technology,
-        and immersive digital experiences into one personal space.
-      </p>
+      <p>A 3D interactive portfolio blending creativity, technology, and immersive digital experiences.</p>
       <p><strong>Focus:</strong> 3D Web Experience · Interactive Design</p>
-      <p>
-        <a href="https://lighthearted-travesseiro-0d586b.netlify.app/" target="_blank">
-          ✨ Explore the Experience
-        </a>
-      </p>
+      <p><a href="https://lighthearted-travesseiro-0d586b.netlify.app/">✨ Explore Portfolio</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Blinkit Sales Analysis Dashboard</h3>
+      <p>A sales analytics dashboard exploring business performance and key sales metrics through interactive visualizations.</p>
+      <p><strong>Stack:</strong> Microsoft Excel · Power BI · Power Query</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💡 More Projects Coming Soon</h3>
+      <p>Continuously exploring real-world datasets, solving analytical problems, and building data-driven solutions.</p>
+      <p><strong>Focus:</strong> Data Analytics · Business Intelligence · Applied AI</p>
     </td>
   </tr>
 </table>
