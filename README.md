@@ -89,29 +89,33 @@ If you're into data, analytics, AI, or simply enjoy solving problems in unconven
   </p>
 </td>
 
-    </td>
-  </tr>
-  <tr>
    
-<td width="50%" valign="top">
-  <h3>✈️ Airline Loyalty Customer Insights</h3>
-  <p>Data analytics project exploring airline customer loyalty, booking behaviour, travel patterns, and customer insights to uncover meaningful business trends.</p>
-  <p><strong>Stack:</strong> Python · SQL · Power BI</p>
-  <p>
-    <a href="https://airline-loyalty-customer-insights.onrender.com/" target="_blank">
-      🚀 Explore Live Demo
-    </a>
-  </p>
-</td>
-
-    </td>
-    <td width="50%" valign="top">
-      <h3>SHIVA DIGITAL REALM</h3>
-      <p>A 3D interactive personal portfolio experience showcasing a creative approach to digital presentation.</p>
-      <p><strong>Focus:</strong> 3D web experience · Interactive design</p>
-      <p><a href="https://lighthearted-travesseiro-0d586b.netlify.app">Explore the experience</a></p>
-    </td>
   </tr>
+ 
+<tr>
+  <td width="50%" valign="top">
+    <h3>✈️ Airline Loyalty Customer Insights</h3>
+    <p>Exploring airline customer loyalty, booking behaviour, travel patterns, and customer insights to uncover meaningful business trends through data analytics.</p>
+    <p><strong>Stack:</strong> Python · SQL · Power BI</p>
+    <p>
+      <a href="https://airline-loyalty-customer-insights.onrender.com/" target="_blank">
+        🚀 Explore Live Demo
+      </a>
+    </p>
+  </td>
+
+  <td width="50%" valign="top">
+    <h3>🌌 SHIVA DIGITAL REALM</h3>
+    <p>A 3D interactive portfolio blending creativity, technology, and immersive digital experiences into one personal space.</p>
+    <p><strong>Focus:</strong> 3D Web Experience · Interactive Design</p>
+    <p>
+      <a href="https://lighthearted-travesseiro-0d586b.netlify.app/" target="_blank">
+        ✨ Explore the Experience
+      </a>
+    </p>
+  </td>
+</tr>
+
 </table>
 
 ## GitHub activity
