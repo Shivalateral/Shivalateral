@@ -92,11 +92,18 @@ If you're into data, analytics, AI, or simply enjoy solving problems in unconven
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Blinkit Sales Analysis</h3>
-      <p>Business intelligence dashboard project focused on sales trends, category performance, and KPI reporting.</p>
-      <p><strong>Stack:</strong> Power BI · Power Query · Excel</p>
-      <p><em>Add the repository or dashboard link when published.</em></p>
+   
+<td width="50%" valign="top">
+  <h3>✈️ Airline Loyalty Customer Insights</h3>
+  <p>Data analytics project exploring airline customer loyalty, booking behaviour, travel patterns, and customer insights to uncover meaningful business trends.</p>
+  <p><strong>Stack:</strong> Python · SQL · Power BI</p>
+  <p>
+    <a href="https://airline-loyalty-customer-insights.onrender.com/" target="_blank">
+      🚀 Explore Live Demo
+    </a>
+  </p>
+</td>
+
     </td>
     <td width="50%" valign="top">
       <h3>SHIVA DIGITAL REALM</h3>
