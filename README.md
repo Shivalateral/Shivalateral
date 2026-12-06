@@ -1,0 +1,110 @@
+<!--
+  GitHub profile README for: Shivalateral
+  Create a public repository named exactly: Shivalateral
+  Place this README.md at the repository root and upload assets/github-banner.png.
+-->
+
+<div align="center">
+  <img src="assets/github-banner.png" alt="Abstract midnight blue and cyan data analytics banner" width="100%" />
+</div>
+
+<h1 align="center">SHIVA PRASAD REDDY KISTIPATI</h1>
+
+<h3 align="center">Data Analyst | Python | SQL | Power BI | Applied AI</h3>
+
+<p align="center">
+  Turning raw data into meaningful insights through analysis, visualization, and practical problem-solving.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/kistipati-shivaprasadreddy/">LinkedIn</a> ·
+  <a href="https://github.com/Shivalateral">GitHub</a> ·
+  <a href="https://leetcode.com/u/K_s_reddy133/">LeetCode</a> ·
+  <a href="https://lighthearted-travesseiro-0d586b.netlify.app">3D Interactive Portfolio</a>
+</p>
+
+---
+
+## About
+
+I am a B.Tech Computer Science (Data Science) graduate with a strong interest in data analytics and business intelligence. I work with Python, SQL, Excel, and Power BI to clean, explore, analyze, and communicate data.
+
+- **Focus:** Data Analytics, Business Intelligence, and applied AI
+- **Currently building:** DataPilot AI and practical analytics case studies
+- **Analytics toolkit:** Python, Pandas, NumPy, SQL, Excel, Power BI, DAX, and Power Query
+- **Education:** B.Tech CSE (Data Science) · CGPA 8.46/10
+- **Experience:** Data Analytics Intern — MTAB Technology Center (Abhyaz)
+
+## Technical toolkit
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,vscode,gcp" alt="Python, databases, Git, GitHub, VS Code and Google Cloud" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Power%20BI-DAX%20%7C%20Power%20Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=111111" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-Advanced%20Analysis-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-Scientific%20Python-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+</p>
+
+## Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>DataPilot AI</h3>
+      <p>An AI-assisted job discovery and matching platform, designed to help organize job search workflows and evaluate opportunities against a candidate profile.</p>
+      <p><strong>Stack:</strong> Python · FastAPI · AI/ML</p>
+      <p><a href="https://github.com/Shivalateral/datapilot-ai">Source code</a> · <a href="https://datapilot-ai-2.onrender.com/">Live demo</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>E-Commerce Sales Insights</h3>
+      <p>Analytics case study using Python, Excel, and Power BI to investigate sales performance, shipping delays, cancellations, and profitability drivers.</p>
+      <p><strong>Stack:</strong> Python · Excel · Power BI</p>
+      <p><em>Add the repository or report link when published.</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Blinkit Sales Analysis</h3>
+      <p>Business intelligence dashboard project focused on sales trends, category performance, and KPI reporting.</p>
+      <p><strong>Stack:</strong> Power BI · Power Query · Excel</p>
+      <p><em>Add the repository or dashboard link when published.</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>SHIVA DIGITAL REALM</h3>
+      <p>A 3D interactive personal portfolio experience showcasing a creative approach to digital presentation.</p>
+      <p><strong>Focus:</strong> 3D web experience · Interactive design</p>
+      <p><a href="https://lighthearted-travesseiro-0d586b.netlify.app">Explore the experience</a></p>
+    </td>
+  </tr>
+</table>
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Shivalateral&show_icons=true&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=E5F3FF&icon_color=22D3EE" height="165" alt="GitHub statistics" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivalateral&layout=compact&hide_border=true&bg_color=0B1220&title_color=22D3EE&text_color=E5F3FF" height="165" alt="Most used languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Shivalateral&hide_border=true&background=0B1220&ring=22D3EE&fire=22D3EE&currStreakLabel=E5F3FF&sideLabels=E5F3FF&dates=94A3B8" alt="GitHub contribution streak" />
+</p>
+
+## Certifications
+
+- Salesforce Certified Agentforce Specialist — Salesforce
+- Introduction to Machine Learning (Elite) — NPTEL, IIT Kharagpur
+- Python for Data Science (Elite) — NPTEL, IIT Madras
+- Database Management Systems — NPTEL, IIT Kharagpur
+
+---
+
+<p align="center">
+  <strong>Curious about data. Focused on insights. Always building.</strong>
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting. Feel free to explore my repositories and connect.</sub>
+</p>
