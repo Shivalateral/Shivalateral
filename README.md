@@ -27,13 +27,32 @@
 
 ## About
 
-I am a B.Tech Computer Science (Data Science) graduate with a strong interest in data analytics and business intelligence. I work with Python, SQL, Excel, and Power BI to clean, explore, analyze, and communicate data.
 
-- **Focus:** Data Analytics, Business Intelligence, and applied AI
-- **Currently building:** DataPilot AI and practical analytics case studies
-- **Analytics toolkit:** Python, Pandas, NumPy, SQL, Excel, Power BI, DAX, and Power Query
-- **Education:** B.Tech CSE (Data Science) · CGPA 8.46/10
-- **Experience:** Data Analytics Intern — MTAB Technology Center (Abhyaz)
+## 👀 Beyond the Data — Who Am I?
+
+Hey! I'm **Shiva Prasad Reddy Kistipati** 👋
+
+Not here just to write code or build dashboards. I'm here to figure out the *why* behind the numbers.
+
+💡 **My thing?** Turning messy datasets into meaningful stories, asking questions nobody thought to ask, and finding insights hidden between the rows.
+
+📊 **Currently exploring:**
+- Making data talk with Python, SQL & Power BI.
+- Building dashboards that actually answer business questions.
+- Exploring AI-powered analytics and intelligent applications.
+- Turning real-world problems into data-driven solutions.
+
+🚀 **Currently:** Data Analytics Intern at MTAB Technology Center (Abhyaz).
+
+🧠 **My mindset:** Don't just collect data. Question it. Explore it. Understand it. Make something meaningful out of it.
+
+### A little plot twist...
+
+I don't believe learning ends when a project is completed. That's usually where the next interesting question begins.
+
+**Still curious. Still experimenting. Still building.**
+
+If you're into data, analytics, AI, or simply enjoy solving problems in unconventional ways, let's connect. 🤝
 
 ## Technical toolkit
 
