@@ -77,11 +77,18 @@ If you're into data, analytics, AI, or simply enjoy solving problems in unconven
       <p><strong>Stack:</strong> Python · FastAPI · AI/ML</p>
       <p><a href="https://github.com/Shivalateral/datapilot-ai">Source code</a> · <a href="https://datapilot-ai-2.onrender.com/">Live demo</a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>E-Commerce Sales Insights</h3>
-      <p>Analytics case study using Python, Excel, and Power BI to investigate sales performance, shipping delays, cancellations, and profitability drivers.</p>
-      <p><strong>Stack:</strong> Python · Excel · Power BI</p>
-      <p><em>Add the repository or report link when published.</em></p>
+  
+<td width="50%" valign="top">
+  <h3>📊 E-Commerce Sales Insights — InsightsR</h3>
+  <p>Analytics case study using Python, Excel, and Power BI to investigate sales performance, shipping delays, cancellations, and profitability drivers.</p>
+  <p><strong>Stack:</strong> Python · Excel · Power BI</p>
+  <p>
+    <a href="https://insightsr.netlify.app/" target="_blank">
+      🚀 Explore Live Demo
+    </a>
+  </p>
+</td>
+
     </td>
   </tr>
   <tr>
