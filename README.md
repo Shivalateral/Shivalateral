@@ -69,54 +69,79 @@ If you're into data, analytics, AI, or simply enjoy solving problems in unconven
 
 ## Featured projects
 
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>DataPilot AI</h3>
-      <p>An AI-assisted job discovery and matching platform, designed to help organize job search workflows and evaluate opportunities against a candidate profile.</p>
-      <p><strong>Stack:</strong> Python · FastAPI · AI/ML</p>
-      <p><a href="https://github.com/Shivalateral/datapilot-ai">Source code</a> · <a href="https://datapilot-ai-2.onrender.com/">Live demo</a></p>
+      <h3>🛒 E-Commerce Sales Insights & Root Cause Analysis</h3>
+      <p>
+        An end-to-end e-commerce analytics project combining Python,
+        Microsoft Excel, and Power BI to investigate sales performance,
+        shipping delays, cancellations, and profitability drivers.
+        Includes statistical analysis and Root Cause Analysis (RCA)
+        to identify operational issues and business insights.
+      </p>
+      <p><strong>🔄 Data Workflow:</strong></p>
+      <ol>
+        <li><strong>Python:</strong> Data cleaning, preprocessing, validation, and statistical analysis using Pandas and NumPy.</li>
+        <li><strong>Python → Excel:</strong> Exporting processed datasets and analytical results into Excel files.</li>
+        <li><strong>Excel:</strong> Data validation, KPI calculations, PivotTables, and supporting analysis.</li>
+        <li><strong>Excel → Power BI:</strong> Importing structured Excel datasets for data modelling, DAX measures, and interactive dashboards.</li>
+        <li><strong>Web Deployment:</strong> Publishing the project website through Netlify for online access to the project and its insights.</li>
+      </ol>
+      <p><strong>🛠️ Tech Stack:</strong> Python · Pandas · NumPy · Excel · Power BI · DAX · Statistics · Netlify</p>
+      <p>
+        <a href="https://insightsr.netlify.app/" target="_blank">🚀 Explore Live Project</a>
+      </p>
     </td>
-  
-<td width="50%" valign="top">
-  <h3>📊 E-Commerce Sales Insights — InsightsR</h3>
-  <p>Analytics case study using Python, Excel, and Power BI to investigate sales performance, shipping delays, cancellations, and profitability drivers.</p>
-  <p><strong>Stack:</strong> Python · Excel · Power BI</p>
-  <p>
-    <a href="https://insightsr.netlify.app/" target="_blank">
-      🚀 Explore Live Demo
-    </a>
-  </p>
-</td>
 
-   
+    <td width="50%" valign="top">
+      <h3>🤖 DataPilot AI</h3>
+      <p>
+        An AI-assisted job discovery and matching platform, designed to
+        help organize job search workflows and evaluate opportunities
+        against a candidate profile.
+      </p>
+      <p><strong>Stack:</strong> Python · FastAPI · AI/ML</p>
+      <p>
+        <a href="https://github.com/Shivalateral/datapilot-ai">Source Code</a> ·
+        <a href="https://datapilot-ai-2.onrender.com/">Live Demo</a>
+      </p>
+    </td>
   </tr>
- 
-<tr>
-  <td width="50%" valign="top">
-    <h3>✈️ Airline Loyalty Customer Insights</h3>
-    <p>Exploring airline customer loyalty, booking behaviour, travel patterns, and customer insights to uncover meaningful business trends through data analytics.</p>
-    <p><strong>Stack:</strong> Python · SQL · Power BI</p>
-    <p>
-      <a href="https://airline-loyalty-customer-insights.onrender.com/" target="_blank">
-        🚀 Explore Live Demo
-      </a>
-    </p>
-  </td>
 
-  <td width="50%" valign="top">
-    <h3>🌌 SHIVA DIGITAL REALM</h3>
-    <p>A 3D interactive portfolio blending creativity, technology, and immersive digital experiences into one personal space.</p>
-    <p><strong>Focus:</strong> 3D Web Experience · Interactive Design</p>
-    <p>
-      <a href="https://lighthearted-travesseiro-0d586b.netlify.app/" target="_blank">
-        ✨ Explore the Experience
-      </a>
-    </p>
-  </td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✈️ Airline Loyalty Customer Insights</h3>
+      <p>
+        Exploring airline customer loyalty, booking behaviour, travel
+        patterns, and customer insights to uncover meaningful business
+        trends through data analytics.
+      </p>
+      <p><strong>Stack:</strong> Python · SQL · Power BI</p>
+      <p>
+        <a href="https://airline-loyalty-customer-insights.onrender.com/" target="_blank">
+          🚀 Explore Live Demo
+        </a>
+      </p>
+    </td>
 
+    <td width="50%" valign="top">
+      <h3>🌌 SHIVA DIGITAL REALM</h3>
+      <p>
+        A 3D interactive portfolio blending creativity, technology,
+        and immersive digital experiences into one personal space.
+      </p>
+      <p><strong>Focus:</strong> 3D Web Experience · Interactive Design</p>
+      <p>
+        <a href="https://lighthearted-travesseiro-0d586b.netlify.app/" target="_blank">
+          ✨ Explore the Experience
+        </a>
+      </p>
+    </td>
+  </tr>
 </table>
+
 
 ## GitHub activity
 
