@@ -5,7 +5,7 @@
 -->
 
 <div align="center">
-  <img src="assets/github-banner.png" alt="Abstract midnight blue and cyan data analytics banner" width="100%" />
+  <img src="assets/github-banner.png" alt="Shiva Prasad Reddy Kistipati — Data Analyst and AI Explorer" width="100%" />
 </div>
 
 <h1 align="center">SHIVA PRASAD REDDY KISTIPATI</h1>
